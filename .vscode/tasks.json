@@ -1,0 +1,28 @@
+{
+    "tasks": [
+        {
+            "type": "process",
+            "label": "Build budget tracker",
+            "command": "C:\\MinGW\\bin\\gcc.exe",
+            "args": [
+                "-std=c99",
+                "-Wall",
+                "-Wextra",
+                "-Wpedantic",
+                "-g",
+                "${workspaceFolder}\\src\\main.c",
+                "-o",
+                "${workspaceFolder}\\src\\main.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": "$gcc",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ],
+    "version": "2.0.0"
+}

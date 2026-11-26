@@ -1,0 +1,8 @@
+budget_data.txt
+*.exe
+*.o
+budget
+.vs/
+x64/
+Debug/
+Release/
