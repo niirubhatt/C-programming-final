@@ -8,7 +8,7 @@
 | **Student ID** | 202605123 |
 | **Project type** | Individual project |
 | **Language / IDE** | C (C99) · Visual Studio 2022 (also builds with GCC / Clang) |
-| **Repository** | https://github.com/Nageshwar0/C-Programming-Project |
+| **Repository** | https://github.com/niirubhatt/C-Programming-final |
 
 ---
 
@@ -167,7 +167,7 @@ All AI-generated code was compiled, tested, and reviewed by me. I can explain ho
 ## 10. Repository Structure
 
 ```
-C-Programming-Project/
+C-Programming-final/
 ├── README.md
 ├── src/
 │   └── main.c
